@@ -1,0 +1,1 @@
+This is my Tech Journal for the SEC-250 class at Champlain College. This will house my notes on technical vocabulary, useful commands, and labs from this class.
